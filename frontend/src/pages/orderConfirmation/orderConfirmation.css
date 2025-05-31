@@ -1,0 +1,125 @@
+
+.confirmation-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.confirmation-header {
+    margin-bottom: 30px;
+}
+
+.success-icon {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.confirmation-header h2 {
+    color: #008000;
+    margin-bottom: 10px;
+    font-size: 1.8em;
+}
+
+.order-id-display {
+    font-size: 1.1em;
+    color: #555;
+}
+
+.order-details-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.order-details-card h3 {
+    margin-top: 0;
+    color: #ff6600;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.status-label {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.status-confirmed {
+    color: #008000;
+    background-color: #e6ffe6;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.items-summary h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    font-size: 0.95em;
+    border-bottom: 1px dotted #f0f0f0;
+}
+
+.total-summary {
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.payment-status {
+    color: #008000;
+    font-weight: 600;
+}
+
+.total-amount {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 10px;
+}
+
+.delivery-info {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.delivery-info h4 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.track-btn {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1em;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.track-btn:hover {
+    background-color: #e55c00;
+}
+
+.confirmation-loading, .confirmation-error {
+    text-align: center;
+    padding: 50px;
+    font-size: 1.4em;
+    color: #ff6600;
+}

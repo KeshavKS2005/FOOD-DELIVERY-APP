@@ -1,0 +1,151 @@
+
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+}
+
+.dashboard-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.welcome-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.welcome-text h3 {
+    margin: 0;
+    color: #1a202c;
+    font-size: 28px; 
+    font-weight: 700;
+}
+
+.welcome-text p {
+    margin: 8px 0 0 0;
+    color: #718096;
+    font-size: 16px;
+}
+
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.status-pill.active {
+    background-color: #def7ec;
+    color: #03543f;
+    border: 1px solid #def7ec;
+}
+
+.status-pill.inactive {
+    background-color: #fde8e8;
+    color: #9b1c1c;
+    border: 1px solid #fde8e8;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+    background-color: currentColor;
+}
+
+.toggle-btn {
+    padding: 10px 20px;
+    background: #e67e22;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.stats-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+    border-color: #cbd5e0;
+}
+
+.stat-card p {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.stat-card h1 {
+    margin: 0;
+    color: #2d3748;
+    font-size: 32px; 
+    font-weight: 800;
+}
+
+
+.stat-card.revenue h1 {
+    color: #276749;
+}
+
+.action-area {
+    width: 100%;
+}
+
+.kitchen-btn {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    background: #1e293b; 
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.kitchen-btn:hover {
+    background: #334155; 
+    background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+

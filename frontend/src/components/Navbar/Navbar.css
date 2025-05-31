@@ -1,0 +1,96 @@
+/* Navbar.css - Premium Zomato/Swiggy inspired navigation */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    height: 70px;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin: 0;
+    background: linear-gradient(135deg, #e23744, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.5px;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-right .nav-link {
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: #3d4152;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.1px;
+}
+
+.navbar-right .nav-link:hover {
+    color: #e23744;
+    background: rgba(226, 55, 68, 0.06);
+}
+
+.btn-login {
+    padding: 9px 20px !important;
+    border: 1.5px solid #e23744 !important;
+    border-radius: 8px !important;
+    color: #e23744 !important;
+    font-weight: 600 !important;
+    background: white !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn-login:hover {
+    background: #e23744 !important;
+    color: white !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(226, 55, 68, 0.3) !important;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+    }
+    .navbar-right .nav-link:not(.btn-login) {
+        display: none;
+    }
+    .title {
+        font-size: 1.3rem;
+    }
+}

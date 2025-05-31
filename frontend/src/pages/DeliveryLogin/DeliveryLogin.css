@@ -1,0 +1,139 @@
+.delivery-auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 40px 20px;
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+.delivery-auth-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 50px 40px;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.delivery-auth-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 6px;
+  background: linear-gradient(to right, #ff6b6b, #feca57);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.auth-header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #2d3436;
+  margin-bottom: 8px;
+}
+
+.auth-header p {
+  color: #636e72;
+  font-size: 16px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+
+.input-group input {
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #dfe6e9;
+  font-size: 16px;
+  color: #2d3436;
+  transition: all 0.3s ease;
+  background: #f9f9f9;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #2a5298;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(42, 82, 152, 0.1);
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 18px;
+  font-size: 18px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.btn-modern {
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #ff6b6b;
+  color: white;
+  box-shadow: 0 10px 20px rgba(255, 107, 107, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #ff5252;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 25px rgba(255, 107, 107, 0.4);
+}
+
+.btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  margin-top: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-footer p {
+  color: #636e72;
+  font-size: 15px;
+}
+
+.auth-footer a {
+  color: #2a5298;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.back-link {
+  font-size: 14px;
+  color: #b2bec3 !important;
+}

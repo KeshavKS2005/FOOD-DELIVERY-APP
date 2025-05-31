@@ -1,0 +1,51 @@
+.delivery-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 35px;
+  background: #2d3436;
+  color: white;
+}
+
+.delivery-nav .logo {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.delivery-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.delivery-nav ul li {
+  display: flex;
+  align-items: center;
+}
+
+.delivery-nav a,
+.delivery-nav button {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 26px;  
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.logout-btn {
+  color: #ff7675 !important;
+}
+
+.switch-btn {
+  background: #0984e3;
+  padding: 10px 18px;
+  border-radius: 6px;
+  color: white !important;
+  font-size: 26px;
+}
